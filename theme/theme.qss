@@ -1,0 +1,583 @@
+QWidget#windowRoot {
+    background: qlineargradient(
+        x1: 0, y1: 0, x2: 1, y2: 1,
+        stop: 0 #f7d7e6,
+        stop: 0.33 #f7ecd9,
+        stop: 0.66 #d9e8f8,
+        stop: 1 #e6dcf6
+    );
+    color: #2e1e34;
+}
+
+QFrame#heroCard, QFrame#contentCard, QFrame#miniCard, QFrame#infoStrip, QFrame#menuTile, QFrame#taskItem {
+    background-color: rgba(255, 250, 244, 0.94);
+    border: 1.5px solid rgba(210, 185, 200, 0.55);
+    border-radius: 24px;
+}
+
+QFrame#moodSummaryCard, QFrame#moodTipCard {
+    background-color: rgba(255, 250, 244, 0.94);
+    border: 1.5px solid rgba(210, 185, 200, 0.55);
+    border-radius: 24px;
+}
+
+QFrame#contentCard {
+    background-color: rgba(255, 252, 248, 0.98);
+}
+
+QFrame#menuTile {
+    border-radius: 18px;
+}
+
+QFrame#taskItem {
+    border: 1px solid rgba(210, 185, 200, 0.5);
+    border-radius: 14px;
+    margin-bottom: 2px;
+}
+
+QPushButton {
+    background-color: #f6c8b8;
+    color: #2e1e34;
+    border: 2px solid #d39f8e;
+    border-radius: 14px;
+    padding: 10px 18px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #f9d7ca;
+}
+
+QPushButton:pressed {
+    background-color: #efb8a4;
+}
+
+QPushButton#primaryButton {
+    background-color: #b8ddb1;
+    border-color: #8ab587;
+}
+
+QPushButton#primaryButton:hover {
+    background-color: #c7e7c2;
+}
+
+QPushButton#primaryButton:pressed {
+    background-color: #a5d39e;
+}
+
+QPushButton#secondaryButton {
+    background-color: #f8e4b2;
+    border-color: #ddb76b;
+}
+
+QPushButton#secondaryButton:hover {
+    background-color: #faebc4;
+}
+
+QPushButton#secondaryButton:pressed {
+    background-color: #f2d99c;
+}
+
+QPushButton#moodButton {
+    min-height: 54px;
+    text-align: left;
+    padding: 14px 16px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+QPushButton#moodButton:hover {
+    border-width: 3px;
+}
+
+QPushButton#moodButton[mood="joyful"] {
+    background-color: #f6d0db;
+    border-color: #df9fb6;
+}
+
+QPushButton#moodButton[mood="joyful"]:hover {
+    background-color: #f8dbe4;
+}
+
+QPushButton#moodButton[mood="calm"] {
+    background-color: #d7eee0;
+    border-color: #9dc9ae;
+}
+
+QPushButton#moodButton[mood="calm"]:hover {
+    background-color: #e2f4e8;
+}
+
+QPushButton#moodButton[mood="focused"] {
+    background-color: #d9e3fb;
+    border-color: #9db0e3;
+}
+
+QPushButton#moodButton[mood="focused"]:hover {
+    background-color: #e4ebfc;
+}
+
+QPushButton#moodButton[mood="sleepy"] {
+    background-color: #e7dcf8;
+    border-color: #b79cd8;
+}
+
+QPushButton#moodButton[mood="sleepy"]:hover {
+    background-color: #eee7fb;
+}
+
+QPushButton#moodButton[mood="overwhelmed"] {
+    background-color: #f8dfca;
+    border-color: #dfa97f;
+}
+
+QPushButton#moodButton[mood="overwhelmed"]:hover {
+    background-color: #fbe7d9;
+}
+
+QPushButton#moodButton[mood="sad"] {
+    background-color: #d5e4f1;
+    border-color: #97b5cd;
+}
+
+QPushButton#moodButton[mood="sad"]:hover {
+    background-color: #e1edf6;
+}
+
+QLabel#eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3.5px;
+    color: #c078a0;
+}
+
+QLabel#homeTitle {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2e1e34;
+}
+
+QLabel#pageTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2e1e34;
+}
+
+QLabel#pageSubtitle, QLabel#tileBody {
+    font-size: 14px;
+    color: #7a6880;
+}
+
+QLabel#softLabel, QLabel#emptyState {
+    font-size: 14px;
+    color: #9a8898;
+}
+
+QLabel#sectionTitle, QLabel#tileTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2e1e34;
+}
+
+QLabel#sessionLabel {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2e1e34;
+}
+
+QLabel#countdownLabel {
+    font-size: 40px;
+    font-weight: 800;
+    color: #2e1e34;
+    padding: 0px;
+}
+
+QLabel#moodToday {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2e1e34;
+}
+
+QLabel#moodTip {
+    font-size: 14px;
+    line-height: 1.4em;
+    color: #7a6880;
+}
+
+QLabel#moodTipHeadline {
+    font-size: 15px;
+    font-weight: 600;
+    color: #2e1e34;
+}
+
+QFrame#infoStrip {
+    background-color: rgba(255, 247, 241, 0.95);
+    border: 1.5px solid rgba(228, 196, 178, 0.85);
+    border-radius: 26px;
+}
+
+QFrame#sparkleCard {
+    background: qlineargradient(
+        x1: 0, y1: 0, x2: 1, y2: 1,
+        stop: 0 rgba(255, 255, 255, 0.92),
+        stop: 1 rgba(250, 236, 227, 0.92)
+    );
+    border: 1px solid rgba(223, 184, 161, 0.9);
+    border-radius: 18px;
+}
+
+QLabel#sparkleTitle {
+    font-size: 15px;
+    font-weight: 700;
+    color: #8a5168;
+}
+
+QLabel#sparkleBody {
+    font-size: 13px;
+    color: #7a6880;
+    line-height: 1.35em;
+}
+
+QLabel#taskText {
+    color: #4a3456;
+}
+
+QLabel#taskText[completed="true"] {
+    color: #8a7090;
+    text-decoration: line-through;
+}
+
+QLabel#deadlineText {
+    font-size: 12px;
+    font-weight: 600;
+    color: #9a8898;
+}
+
+QLabel#deadlineText[deadlineState="today"] {
+    color: #c27a3d;
+}
+
+QLabel#deadlineText[deadlineState="late"] {
+    color: #bf5c73;
+}
+
+QLabel#deadlineText[deadlineState="upcoming"] {
+    color: #6f7ca8;
+}
+
+QLabel#deadlineBadge {
+    border-radius: 10px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+QLabel#deadlineBadge[deadlineLevel="overdue"] {
+    background-color: #fce8ef;
+    border: 1px solid #e8a0be;
+    color: #9e4f69;
+}
+
+QLabel#deadlineBadge[deadlineLevel="today"] {
+    background-color: #fde8d4;
+    border: 1px solid #e4b58a;
+    color: #b9682f;
+}
+
+QLabel#deadlineBadge[deadlineLevel="tomorrow"] {
+    background-color: #fdf3cd;
+    border: 1px solid #e4d089;
+    color: #8f7b2d;
+}
+
+QLabel#deadlineBadge[deadlineLevel="week"] {
+    background-color: #dce8fc;
+    border: 1px solid #a8c0ec;
+    color: #5371a8;
+}
+
+QLabel#deadlineBadge[deadlineLevel="future"] {
+    background-color: #e7eefc;
+    border: 1px solid #bfd0f2;
+    color: #657faa;
+}
+
+QLabel#deadlineBadge[deadlineLevel="none"] {
+    background-color: transparent;
+    border: none;
+    color: #9a8898;
+    padding: 0px;
+}
+
+QLineEdit, QTextEdit, QListWidget {
+    background-color: #fffaf7;
+    border: 2px solid #e4c8bc;
+    border-radius: 16px;
+    padding: 10px 12px;
+    selection-background-color: #f6c8b8;
+    selection-color: #2e1e34;
+    color: #2e1e34;
+}
+
+QLineEdit:focus, QTextEdit:focus {
+    border-color: #c898b8;
+}
+
+QPushButton#clearDeadlineButton {
+    background-color: transparent;
+    border: none;
+    color: #9a8898;
+    padding: 6px 8px;
+    font-size: 14px;
+}
+
+QPushButton#clearDeadlineButton:hover {
+    color: #6e5a72;
+    background-color: rgba(255, 250, 244, 0.8);
+}
+
+QDialog#deadlineDialog {
+    background-color: rgba(255, 250, 244, 0.98);
+    border: 1.5px solid rgba(210, 185, 200, 0.6);
+    border-radius: 20px;
+}
+
+QCalendarWidget#deadlineCalendar QWidget {
+    alternate-background-color: #fff4ef;
+    background-color: #fffaf7;
+}
+
+QCalendarWidget#deadlineCalendar {
+    border: 1px solid rgba(223, 184, 161, 0.75);
+    border-radius: 18px;
+    padding: 8px;
+    background-color: #fffaf7;
+}
+
+QCalendarWidget#deadlineCalendar QAbstractItemView:enabled {
+    background-color: #fffaf7;
+    color: #4a3456;
+    selection-background-color: #f6d0db;
+    selection-color: #2e1e34;
+    border-radius: 14px;
+}
+
+QCalendarWidget#deadlineCalendar QToolButton {
+    background-color: transparent;
+    color: #4a3456;
+    font-weight: 700;
+    border: none;
+    padding: 4px 8px;
+}
+
+QCalendarWidget#deadlineCalendar QToolButton#qt_calendar_monthbutton {
+    padding-right: 18px;
+}
+
+QCalendarWidget#deadlineCalendar QToolButton#qt_calendar_monthbutton::menu-indicator {
+    subcontrol-origin: padding;
+    subcontrol-position: center right;
+    right: 4px;
+    width: 10px;
+    height: 10px;
+}
+
+QCalendarWidget#deadlineCalendar QMenu {
+    background-color: #fffaf7;
+    color: #4a3456;
+}
+
+QCalendarWidget#deadlineCalendar QSpinBox {
+    background-color: #fffaf7;
+    color: #4a3456;
+    selection-background-color: #f6c8b8;
+}
+
+QTimeEdit#deadlineTime {
+    background-color: #fffaf7;
+    border: 2px solid #e4c8bc;
+    border-radius: 14px;
+    padding: 10px 14px;
+    color: #4a3456;
+    min-height: 24px;
+    font-size: 15px;
+    padding-right: 34px;
+}
+
+QTimeEdit#deadlineTime:focus {
+    border-color: #c898b8;
+}
+
+QTimeEdit#deadlineTime::up-button, QTimeEdit#deadlineTime::down-button {
+    subcontrol-origin: border;
+    width: 22px;
+    border-left: 1px solid #e4c8bc;
+    background-color: rgba(248, 228, 178, 0.55);
+}
+
+QTimeEdit#deadlineTime::up-button {
+    subcontrol-position: top right;
+    border-top-right-radius: 12px;
+}
+
+QTimeEdit#deadlineTime::down-button {
+    subcontrol-position: bottom right;
+    border-bottom-right-radius: 12px;
+    border-top: 1px solid #e4c8bc;
+}
+
+QTimeEdit#deadlineTime::up-button:hover, QTimeEdit#deadlineTime::down-button:hover {
+    background-color: rgba(250, 235, 196, 0.9);
+}
+
+QTimeEdit#deadlineTime::up-arrow, QTimeEdit#deadlineTime::down-arrow {
+    width: 8px;
+    height: 8px;
+}
+
+QLineEdit#pomodoroDurationInput {
+    background-color: #fffaf7;
+    border: 2px solid #e4c8bc;
+    border-radius: 14px;
+    padding: 8px 12px;
+    color: #4a3456;
+    min-width: 64px;
+    min-height: 22px;
+    font-size: 15px;
+}
+
+QLineEdit#pomodoroDurationInput:focus {
+    border-color: #c898b8;
+}
+
+QFrame#pomodoroDurationSection {
+    background-color: rgba(255, 250, 244, 0.94);
+    border: 1.5px solid rgba(210, 185, 200, 0.55);
+    border-radius: 20px;
+}
+
+QLabel#pomodoroDurationLabel {
+    font-size: 14px;
+    font-weight: 600;
+    color: #7a6880;
+}
+
+QCalendarWidget QAbstractItemView:enabled {
+    background-color: #fffaf7;
+    color: #4a3456;
+    selection-background-color: #f6d0db;
+    selection-color: #2e1e34;
+}
+
+QListWidget#historyList {
+    padding: 8px;
+}
+
+QTextEdit {
+    padding: 14px;
+}
+
+QScrollArea {
+    border: none;
+    background: transparent;
+}
+
+QScrollBar:vertical {
+    width: 6px;
+    background: transparent;
+    margin: 4px 0 4px 0;
+}
+
+QScrollBar::handle:vertical {
+    background: rgba(200, 160, 185, 0.5);
+    border-radius: 3px;
+    min-height: 28px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical,
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: transparent;
+    height: 0px;
+}
+
+QListWidget::item {
+    padding: 10px 8px;
+    border-bottom: 1px solid #f1dfd7;
+}
+
+QListWidget::item:selected {
+    background-color: rgba(244, 200, 212, 0.4);
+    border-radius: 8px;
+}
+
+QProgressBar {
+    min-height: 18px;
+    border: 2px solid #d5b8a8;
+    border-radius: 10px;
+    background-color: #fff6f2;
+    text-align: center;
+    color: #2e1e34;
+}
+
+QProgressBar::chunk {
+    border-radius: 8px;
+    background: qlineargradient(
+        x1: 0, y1: 0, x2: 1, y2: 0,
+        stop: 0 #b4ddb8,
+        stop: 1 #88c8a0
+    );
+}
+
+QLabel#mascotBadge, QLabel#heroMascot {
+    background-color: rgba(255, 255, 255, 0.55);
+    border: 2px solid #efd4c7;
+    border-radius: 28px;
+}
+
+QLabel#moodPreviewImage {
+    background-color: rgba(255, 255, 255, 0.52);
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 22px;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 6px;
+    border: 1.5px solid #d0a8c0;
+    background-color: rgba(255, 250, 244, 0.98);
+}
+
+QCheckBox::indicator:checked {
+    background-color: #b4ddb8;
+}
+
+QFrame#moodSummaryCard[mood="joyful"], QFrame#moodTipCard[mood="joyful"] {
+    background-color: #fff3f7;
+    border-color: #df9fb6;
+}
+
+QFrame#moodSummaryCard[mood="calm"], QFrame#moodTipCard[mood="calm"] {
+    background-color: #f2fbf6;
+    border-color: #9dc9ae;
+}
+
+QFrame#moodSummaryCard[mood="focused"], QFrame#moodTipCard[mood="focused"] {
+    background-color: #f3f7ff;
+    border-color: #9db0e3;
+}
+
+QFrame#moodSummaryCard[mood="sleepy"], QFrame#moodTipCard[mood="sleepy"] {
+    background-color: #f8f4ff;
+    border-color: #b79cd8;
+}
+
+QFrame#moodSummaryCard[mood="overwhelmed"], QFrame#moodTipCard[mood="overwhelmed"] {
+    background-color: #fff7f1;
+    border-color: #dfa97f;
+}
+
+QFrame#moodSummaryCard[mood="sad"], QFrame#moodTipCard[mood="sad"] {
+    background-color: #f2f8fc;
+    border-color: #97b5cd;
+}
